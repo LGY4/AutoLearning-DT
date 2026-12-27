@@ -1,0 +1,26 @@
+# AutoLearning (AutoLearning fork) — full module set with every shipped module enabled.
+# Matches requirements/full.txt plus the optional parsers and the Manim renderer.
+-r modules/audio-overview.txt
+-r modules/books.txt
+-r modules/calendar.txt
+-r modules/co-writer.txt
+-r modules/knowledge.txt
+-r modules/mastery.txt
+-r modules/memory.txt
+-r modules/notebook.txt
+-r modules/partners.txt
+-r modules/providers.txt
+-r modules/questions.txt
+-r modules/parsing.txt
+-r modules/parser-docling.txt
+-r modules/parser-liteparse.txt
+-r modules/parser-markitdown.txt
+-r modules/parser-pymupdf4llm.txt
+-r modules/reading.txt
+-r modules/research.txt
+-r modules/renderer-manim.txt
+-r modules/server.txt
+-r modules/solve.txt
+-r modules/video-lesson.txt
+-r modules/visualize.txt
+-r modules/web.txt
